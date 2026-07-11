@@ -1,0 +1,98 @@
+/* ===== ESTILO GERAL ===== */
+body {
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e3f2fd; /* Azul clarinho */
+    padding: 40px 20px;
+}
+body.com-transicao {
+    transition: background-color 0.5s ease;
+}
+/* ===== TÍTULO ===== */
+h1 {
+    color: #1565c0;
+    margin-top: 50px; 
+    margin-bottom: 30px;
+}
+
+button {
+    display: inline-block;
+    margin: 10px;
+    padding: 12px 25px; /* Ajustado levemente */
+    font-size: 16px;
+    background-color: #64b5f6; 
+    color: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.2s, background-color 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+button:active {
+    transform: scale(0.95);                  /* Dá uma leve encolhida ao ser clicado */
+    box-shadow: 0 2px 5px rgba(0,0,0,0.2);   /* Diminui a sombra para parecer que afundou */
+}
+/* ===== CAIXINHA DO RESULTADO (MODO CLARO) ===== */
+.container-resultado {
+    background-color: #ffffff; /* Fundo branco da caixinha */
+    max-width: 400px; /* Largura máxima para não ficar gigante no notebook */
+    margin: 30px auto 0 auto; /* Centraliza na tela e desgruda dos botões */
+    padding: 20px;
+    border-radius: 12px; /* Cantinhos arredondados */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra super suave */
+    display: none; /* Esconde a caixinha enquanto ela estiver vazia */
+}
+
+/* ===== RESULTADO ===== */
+#resultado {
+    max-width: 600px; 
+    margin: 0 auto;
+    text-align: center; 
+    line-height: 1.6;
+    padding: 10px;
+    white-space: pre-line; 
+    color: #1565c0;
+    font-size: 18px;
+}
+
+/* ===== BOTÃO NOTURNO FLUTUANTE===== */
+#btn-noturno {
+    position: fixed;
+    top: 20px;
+    right: 20px; /*no canto superior direito*/
+    width: 45px;
+    height: 50px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 20px;
+    z-index: 1000;
+}
+
+
+/* ===== MODO NOTURNO ===== */
+body.dark-mode {
+    background-color: #121212;
+    color: #e3f2fd;
+}
+
+body.dark-mode h1,body.dark-mode #resultado{
+    color: #90caf9;
+}
+
+/* Botão padrão no modo escuro */
+body.dark-mode button {
+    background-color: #1565c0; 
+}
+body.dark-mode button:hover {
+    background-color: #1565c0;
+}
+/* CAIXINHA DO RESULTADO NO MODO NOTURNO */
+body.dark-mode .container-resultado {
+    background-color: #1e1e1e;       /* Cinza escuro confortável */
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
